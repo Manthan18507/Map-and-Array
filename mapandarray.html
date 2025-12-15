@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Array and Map Example</title>
+</head>
+
+<body>
+    <h2>Array and Map Demo</h2>
+    <div id="output"></div>
+
+    <script>
+       
+        const fruits = ["Apple", "Banana", "Cherry", "Date"];
+
+      
+        const fruitColors = new Map();
+        fruitColors.set("Apple", "Red");
+        fruitColors.set("Banana", "Yellow");
+        fruitColors.set("Cherry", "Red");
+        fruitColors.set("Date", "Brown");
+
+       
+        let output = "<h3>Fruits Array:</h3><ul>";
+        fruits.forEach(fruit => {
+            output += `<li>${fruit}</li>`;
+        });
+        output += "</ul>";
+
+        output += "<h3>Fruit Colors Map:</h3><ul>";
+        fruitColors.forEach((color, fruit) => {
+            output += `<li>${fruit}: ${color}</li>`;
+        });
+        output += "</ul>";
+
+        document.getElementById("output").innerHTML = output;
+    </script>
+</body>
+
+</html>
